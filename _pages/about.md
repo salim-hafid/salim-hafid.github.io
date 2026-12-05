@@ -8,7 +8,9 @@ redirect_from:
 ---
 
 # About
-I am currently a post-doctoral researcher at the [medialab](https://medialab.sciencespo.fr/en/) at [Sciences Po](https://www.sciencespo.fr/en/). I work on the ["AI for Democracy: Democratic Commons"](https://about.make.org/democratic-commons/landing-page) project under the supervision of [Jean-Philippe Cointet](https://medialab.sciencespo.fr/en/people/jean-philippe-cointet/).
+I am currently a Visiting Scholar at the [Deliberative Democracy Lab](https://deliberation.stanford.edu/) at [Stanford University](https://www.stanford.edu/). In collaboration with [Alice Siu](https://deliberation.stanford.edu/people/alice-siu) and [James Fishkin](https://politicalscience.stanford.edu/people/james-fishkin), I work on both the causal drivers of opinion shift in online deliberation and on AI methods for AI-assisted deliberation.
+
+I am also a post-doctoral researcher at the [medialab](https://medialab.sciencespo.fr/en/) at [Sciences Po](https://www.sciencespo.fr/en/). I work on the ["AI for Democracy: Democratic Commons"](https://about.make.org/democratic-commons/landing-page) project in collaboration with [Jean-Philippe Cointet](https://medialab.sciencespo.fr/en/people/jean-philippe-cointet/).
 
 Previously, I did a PhD in Computer Science at [LIRMM](https://www.lirmm.fr/lirmm-en/), at the University of Montpellier in France, under the supervision of [Konstantin Todorov](https://www.lirmm.fr/konstantin-todorov/) and [Sandra Bringay](https://www.lirmm.fr/~bringay/). I also did several research visits at [GESIS](https://www.gesis.org/en/home) (Leibniz Institute for the Social Sciences) in Germany, in collaboration with [Stefan Dietze](https://stefandietze.wordpress.com/). 
 
