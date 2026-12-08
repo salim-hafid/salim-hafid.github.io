@@ -1,5 +1,5 @@
 ---
-title: "ENCODE2026 workshop on Deliberation, Social Choice, and Democratic Innovations"
+title: "Deliberation, Social Choice, and Democratic Innovations (ENCODE 2026 Conference)"
 collection: talks
 type: "Invited talk"
 permalink: /talks/2026-11-encode-workshop-rotterdam
