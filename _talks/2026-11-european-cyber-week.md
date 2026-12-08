@@ -1,5 +1,5 @@
 ---
-title: "(Upcoming) European Cyber Week"
+title: "European Cyber Week"
 collection: talks
 type: "Invited talk"
 permalink: /talks/2026-11-european-cyber-week
